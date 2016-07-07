@@ -9,9 +9,12 @@
 * [MACRO: Copy Macro as “Execute a Macro”](https://forum.keyboardmaestro.com/t/macro-copy-macro-as-execute-a-macro/4133)
 * [MACRO: Find Macros that use Selected Sub-Macro](https://forum.keyboardmaestro.com/t/macro-find-macros-that-use-selected-sub-macro/4117)
 * [MACRO: Go To Executed Macro](https://forum.keyboardmaestro.com/t/go-to-executed-macro/3987)
+* [MACRO: Dynamic Prompt for User Input](https://forum.keyboardmaestro.com/t/macro-dynamic-prompt-for-user-input/4318)
 
 ## KM Editor Stuff
+* [MACRO: Run Current Macro](https://forum.keyboardmaestro.com/t/macro-run-current-macro/4333)
 * [MACRO: Reveal Macro Group](https://forum.keyboardmaestro.com/t/macro-reveal-macro-group/4186)
+* [Get Selected Macro UUID](https://forum.keyboardmaestro.com/t/macro-get-selected-macro-uuid-and-name-without-the-clipboard/4330)
 
 ## Examples
 * [MACRO: Prompt Validation Example](https://forum.keyboardmaestro.com/t/macro-prompt-validation-example/4284)

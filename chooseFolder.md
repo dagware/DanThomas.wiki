@@ -7,14 +7,10 @@
 	var app = Application.currentApplication();
 	app.includeStandardAdditions = true;
 
-	var folder;
 	try {
-		folder = app.chooseFolder({withPrompt: "Select a Folder"}).toString();
+		return app.chooseFolder({withPrompt: "Select a Folder"}).toString();
 	} catch (e) {
-		folder = "";
+		return "";
 	}
-
-	return folder;
-
 })();
 ```

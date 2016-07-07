@@ -1,4 +1,5 @@
 * [Array.prototype.removeBlankLines](Array.prototype.removeBlankLines)
+* [chooseFile](chooseFile)
 * [chooseFolder](chooseFolder)
 * [clipboardContainsType](clipboardContainsType)
 * [ConvertNSDateToDate](ConvertNSDateToDate)
@@ -17,6 +18,7 @@
 * [getKMMacroAndGroupByMacroUUID](getKMMacroAndGroupByMacroUUID)
 * [getKMMacrosPlistStringFromClipboard](getKMMacrosPlistStringFromClipboard)
 * [getKMMacrosSourceFileName](getKMMacrosSourceFileName)
+* [getKMMacroTriggersSummary](getKMMacroTriggersSummary)
 * [getKMPlistFromClipboard](getKMPlistFromClipboard)
 * [getKMStatsFileName](getKMStatsFileName)
 * [getObjectPropertiesAndValues](getObjectPropertiesAndValues)

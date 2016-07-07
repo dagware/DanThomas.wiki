@@ -7,6 +7,7 @@
 * [GetKMActionListFromClipboard](GetKMActionListFromClipboard)
 * [GetKMMacroListFromClipboard](GetKMMacroListFromClipboard)
 * [GetKMMacroNamesAndUUIDsFromClipboard](GetKMMacroNamesAndUUIDsFromClipboard)
+* [GetKMSelectedMacroUUID](GetKMSelectedMacroUUID)
 * [GetObjcPropertyValueByName](GetObjcPropertyValueByName)
 * [GetSortedListOfStrings](GetSortedListOfStrings)
 * [KM Execute an Action Plist](KM Execute an Action Plist)
