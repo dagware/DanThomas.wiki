@@ -1,3 +1,1 @@
-* [Keyboard Maestro Macros, Plugins and Videos](Keyboard Maestro Macros, Plugins and Videos)
-* [JavaScript for Automation (JXA)](JavaScript for Automation (JXA))
-* [AppleScript](AppleScript)
+### All content has been moved back to the [main repository](https://github.com/dagware/DanThomas).
